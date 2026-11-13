@@ -4,6 +4,8 @@ Reusable Python SDK, CLI, packet monitor, and FastAPI controller service for an 
 
 This has nothing to do with Energize Lab, there is no official support.
 
+Your support is well appreciated; please donate here: <https://paypal.me/cechineljeff>
+
 Protocol reference: <https://github.com/uDamocles/EilikSerialController>
 
 ## What This Implements
