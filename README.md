@@ -577,3 +577,6 @@ cli.py
 tests/
 README.md
 ```
+
+### Optional Mission Control status client
+A separate deterministic timer may fetch the fixed private Quinn tailnet cached feed. The first valid four-bot snapshot is silent; only confirmed new blocked/recovery transitions use a fixed bot name and safe phrase on the local display. Strict stale checks, quiet 21–08 London, one attempt per 10 minutes, atomic reservation before transport and no retry on timeout. The worker requires a recent genuine watchdog handshake and no active recovery; no additional serial probe, no motion, no model or agent gateway call. No raw details, credential or public-post claims. Default invocation is read-only dry run; --apply enables the policy.
